@@ -1,12 +1,12 @@
 {
-    "id": "pastaponics",
-    "title": "Pastaponics",
-    "pitch": "A modular, 3D‑printed hydroponic medium enabling plant‑driven nutrient self‑regulation through spatially differentiated nutrient channels.",
-    "category": "lab",
-    "href": "index.html",
-    "readme": "README.md",
-    "order": 7,
-    "section": "featured",
+  "id": "pastaponics",
+  "title": "Pastaponics",
+  "pitch": "A modular, 3D‑printed hydroponic medium enabling plant‑driven nutrient self‑regulation through spatially differentiated nutrient channels.",
+  "category": "lab",
+  "href": "index.html",
+  "readme": "README.md",
+  "order": 7,
+  "section": "featured",
   "video": "/videos/demo_pasta.mp4",
-    "icon": "PP"
+  "icon": "PP"
 }
